@@ -18,6 +18,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\ProductManager.AppHost\ProductManager.AppHost.ServiceDefaults\ProductManager.AppHost.ServiceDefaults.csproj" />
     <ProjectReference Include="..\ProductManager.Application\ProductManager.Application.csproj" />
     <ProjectReference Include="..\ProductManager.Infrastructure\ProductManager.Infrastructure.csproj" />
   </ItemGroup>
