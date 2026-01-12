@@ -9,9 +9,12 @@ using ProductManager.Infrastructure.Repositories;
 var builder = WebApplication.CreateBuilder(args);
 
 //mydependece
-builder.Services.AddDbContext<AppDbContext>(options =>options.UseNpgsql(
-    builder.Configuration.GetConnectionString("DefaultConnection")
+builder.Services.AddDbContext<AppDbContext>(options =>options.UseNpgsql( 
+   builder.Configuration.GetConnectionString("DefaultConnection")
     ));
+
+Console.WriteLine("Connection String: " + builder.Configuration.GetConnectionString("DefaultConnection"));
+
 
 builder.Services.AddMediatR(cfg=>cfg.RegisterServicesFromAssembly(typeof
     (AssemblyReference).Assembly));
@@ -20,6 +23,8 @@ builder.Services.AddMediatR(cfg=>cfg.RegisterServicesFromAssembly(typeof
 builder.Services.AddScoped<IProdutoRepository, ProdutoRepository>();
 //builder.Services.AddScoped<IProdutoService,ProdutoService>();
 
+//Aspire
+builder.AddServiceDefaults();
 // Add services to the container.
 
 builder.Services.AddControllers();
@@ -28,6 +33,8 @@ builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
+
+app.MapDefaultEndpoints();
 
 // Configure the HTTP request pipeline.
 if (app.Environment.IsDevelopment())

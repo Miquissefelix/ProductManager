@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36310.24 d17.14
+VisualStudioVersion = 17.14.36310.24
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductManager.API", "ProductManager.API\ProductManager.API.csproj", "{9A9A04E9-D0A9-4625-90E3-2E21C7E5F81E}"
 EndProject
@@ -12,6 +12,10 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductManager.Infrastructure", "ProductManager.Infrastructure\ProductManager.Infrastructure.csproj", "{CA844126-5732-4927-AEDB-CFBFE793C207}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductManager.Tests", "ProductManager.Tests\ProductManager.Tests.csproj", "{4E064211-9FCE-4AA3-B21C-7587C4071DA0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductManager.AppHost", "ProductManager.AppHost\ProductManager.AppHost.AppHost\ProductManager.AppHost.csproj", "{2E913EE2-0664-43C9-9BF7-8A36E78FC473}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProductManager.AppHost.ServiceDefaults", "ProductManager.AppHost\ProductManager.AppHost.ServiceDefaults\ProductManager.AppHost.ServiceDefaults.csproj", "{DA3EC30B-42C9-2EDC-2E7F-20CB5E808E84}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -39,6 +43,14 @@ Global
 		{4E064211-9FCE-4AA3-B21C-7587C4071DA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4E064211-9FCE-4AA3-B21C-7587C4071DA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4E064211-9FCE-4AA3-B21C-7587C4071DA0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2E913EE2-0664-43C9-9BF7-8A36E78FC473}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2E913EE2-0664-43C9-9BF7-8A36E78FC473}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2E913EE2-0664-43C9-9BF7-8A36E78FC473}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2E913EE2-0664-43C9-9BF7-8A36E78FC473}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA3EC30B-42C9-2EDC-2E7F-20CB5E808E84}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA3EC30B-42C9-2EDC-2E7F-20CB5E808E84}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA3EC30B-42C9-2EDC-2E7F-20CB5E808E84}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA3EC30B-42C9-2EDC-2E7F-20CB5E808E84}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
